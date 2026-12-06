@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Hi, I'm Janani! 👋<br><br>🎓 I'm a B.Tech Information Technology student at Saveetha Engineering College.<br><br>💻 Passionate about software development and technology.<br><br>🌱 Currently learning **Java, Data Structures & Algorithms, Python and C**.<br><br>🚀 Interested in problem-solving, software development and exploring new technologies.<br><br>🎯 My goal is to become a skilled software developer and continuously improve my technical skills.<br><br>✨ Learning something new every day and building my journey one step at a time!
+### Hi, I'm Janani! 👋<br><br>🎓 I'm a B.Tech Information Technology student at Saveetha Engineering College.<br><br>💻 Passionate about software development and technology.<br><br>🌱 Currently learning **Java, Data Structures & Algorithms, Python and C**.<br><br>🚀 Interested in problem-solving, software development and exploring new technologies.<br><br>🎯 My goal is to become a skilled software developer and continuously improve my technical skills. <br><br>✨ Learning something new every day and building my journey one step at a time!
 
 
 ## 🌐 Socials:
